@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "growthmod",
+  "version": "1.0.0",
+  "name": "GrowthMod",
+  "description": "Mod que permite o jogador crescer comendo e sobrevivendo; mostra HUD e GUI de crescimento.",
+  "authors": [
+    "generated"
+  ],
+  "contact": {
+  },
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.growthmod.GrowthMod"
+    ],
+    "client": [
+      "com.growthmod.GrowthClient"
+    ]
+  },
+  "mixins": [
+    "mixins.growthmod.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.14.0",
+    "fabric": "*",
+    "minecraft": "1.20.1"
+  }
+}
